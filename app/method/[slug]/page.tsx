@@ -48,7 +48,6 @@ const comparisonRows = [
     unit: "10㎡で40,000〜97,000円程度",
     life: "10〜12年",
     days: "1〜2日（ベランダの広さによる）",
-    place: "ベランダ・小面積",
     topcoat: "5年に1度程度",
     note: "ガラス繊維のマットに樹脂を含浸させて硬化させる工法。強度が高く、住宅のベランダで広く使われます。",
   },
@@ -58,7 +57,6 @@ const comparisonRows = [
     unit: "10㎡で45,000〜88,000円程度（工法の別なし）",
     life: "5年ほど（密着工法）",
     days: "1週間程度（家庭用ベランダサイズ）",
-    place: "新築・下地の状態が良い場所",
     topcoat: "寿命5年程度",
     note: "下地に直接ウレタンを塗布する方法。下地の湿気や動きの影響を受けやすい工法です。",
   },
@@ -68,7 +66,6 @@ const comparisonRows = [
     unit: "10㎡で45,000〜88,000円程度（工法の別なし）",
     life: "15年ほど（通気緩衝工法）",
     days: "1週間程度（家庭用ベランダサイズ）",
-    place: "改修工事・湿気の多い場所・屋上",
     topcoat: "寿命5年程度",
     note: "通気緩衝シートを挟んでから施工する方法。下地の湿気や動きを吸収します。",
   },
@@ -78,7 +75,6 @@ const comparisonRows = [
     unit: "10㎡で35,000〜93,000円程度",
     life: "12〜18年",
     days: "記載なし",
-    place: "屋上・大面積",
     topcoat: "塗り替え不要",
     note: "工場で製造された防水シートを敷く工法。接着工法と機械的固定工法があり、平らで広い面に向きます。",
   },
@@ -252,7 +248,6 @@ export default async function MethodPage({ params }: Props) {
                   <th className="px-4 py-3 font-bold">費用の目安</th>
                   <th className="px-4 py-3 font-bold">耐用年数</th>
                   <th className="px-4 py-3 font-bold">施工日数</th>
-                  <th className="px-4 py-3 font-bold">向いている場所</th>
                   <th className="px-4 py-3 font-bold">トップコートの周期</th>
                 </tr>
               </thead>
@@ -268,7 +263,6 @@ export default async function MethodPage({ params }: Props) {
                     <td className="px-4 py-3 font-bold text-[#059669]">{row.unit}</td>
                     <td className="px-4 py-3 text-gray-700 whitespace-nowrap">{row.life}</td>
                     <td className="px-4 py-3 text-gray-700 whitespace-nowrap">{row.days}</td>
-                    <td className="px-4 py-3 text-gray-700">{row.place}</td>
                     <td className="px-4 py-3 text-gray-700">{row.topcoat}</td>
                   </tr>
                 ))}
