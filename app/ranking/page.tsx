@@ -7,9 +7,9 @@ import { RelatedGuides } from "@/lib/guides";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ranking/" },
-  title: "防水工事の優良業者・会社ランキングTOP10【2026年・ベランダ/屋上】",
+  title: "防水工事の業者・会社ランキング10社【2026年】1位は防水工事屋さんPRO",
   description:
-    "屋上・ベランダの防水工事を頼める優良業者・会社10社を、対応エリア・工法・見積もりの取り方・運営形態で比較したランキングです。優良業者の見分け方として、建設業許可（防水工事業）の調べ方、保証の書面、見積もりの内訳の確認方法も解説しています。",
+    "防水工事の業者・会社10社を対応エリア・防水工事の取扱い範囲・見積もりの取り方・運営形態の4基準で順位づけ。1位 防水工事屋さんPRO（自社施工・29都府県）、2位 ヌリカエ、3位 リショップナビ。建設業許可・防水施工技能士・保証の書面で優良業者を見分ける方法も解説します。",
 };
 
 type BasicInfoItem = { label: string; value: string };
@@ -135,6 +135,30 @@ export default function RankingPage() {
         <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
           防水工事の優良業者は、建設業許可（防水工事業）、防水施工技能士の在籍、保証の書面、見積もりの内訳で見分けます。防水施工技能士は、職業能力開発促進法にもとづく国家検定「技能検定」の防水施工職種に合格した人が名乗れる資格です（厚生労働省）。本ページでは、ベランダ・バルコニーと屋上の防水工事を依頼できる業者・会社10社を、対応エリア・防水工事の取扱い範囲・見積もりの取り方・運営形態の4基準で比較しています。運営会社と口コミ評価は、当サイトが取得日を記録して一次確認できた情報のみを掲載しています。
         </p>
+        <div className="max-w-3xl mx-auto mt-6 text-left bg-white border border-gray-200 rounded-2xl p-5">
+          <p className="text-sm font-bold text-gray-900 mb-2">防水工事の業者・会社ランキング 上位3社（各社の公式サイトで2026年12月1日確認）</p>
+          <ol className="text-sm text-gray-800 leading-relaxed space-y-2 list-decimal pl-5">
+            <li>
+              <strong>防水工事屋さんPRO</strong>（運営：株式会社GRACE）：公式サイトに「完全自社施工」と記載があります。対応エリアは公式の一覧に掲載された29都府県で、相談・点検・見積もりは無料です。
+            </li>
+            <li>
+              <strong>ヌリカエ</strong>（運営：株式会社Re:Fact）：外壁・屋根塗装などの業者を紹介するサービスで、掲載社数は5,718社（公式表示・12月1日更新）です。財務状況・工事実績・クレームの有無などの審査基準をクリアした会社を掲載し、相談と業者の紹介は無料です。
+            </li>
+            <li>
+              <strong>リショップナビ</strong>（運営：株式会社じげん）：加盟リフォーム会社 約4,000社の中から最大5社を無料で紹介します。契約した会社が倒産した場合に前払金の返還や代わりの会社の紹介を受けられる「リショップナビ安心保証」があります。
+            </li>
+          </ol>
+          <p className="text-xs text-gray-600 mt-3">
+            順位は上の4基準によるもので、工事金額の安さと掲載料は含めていません。このページは業者・会社の総合ランキングです。安さを重視して格安の防水工事業者を探す場合は
+            <Link href="/ranking/cheap/" className="text-[#2563EB] underline">格安・激安の防水工事を選ぶ前に見積もりで確認する項目</Link>
+            を、DIYで済ませるか業者に頼むかを決める場合は
+            <Link href="/cost/diy-vs-pro/" className="text-[#2563EB] underline">防水工事はDIYとプロのどちらがよいか</Link>
+            をご覧ください。出典：
+            <a href="https://bousui-pro.com/" target="_blank" rel="nofollow noopener" className="underline">防水工事屋さんPRO 公式サイト</a>・
+            <a href="https://www.nuri-kae.jp/" target="_blank" rel="nofollow noopener" className="underline">ヌリカエ 公式サイト</a>・
+            <a href="https://rehome-navi.com/" target="_blank" rel="nofollow noopener" className="underline">リショップナビ 公式サイト</a>（2026年12月1日確認）
+          </p>
+        </div>
         <div className="max-w-3xl mx-auto mt-6 text-left bg-[#EFF6FF] border border-[#2563EB]/20 rounded-2xl p-5">
           <p className="text-sm font-bold text-[#2563EB] mb-2">屋上・ベランダの防水工事で優良業者を見分ける3つの確認</p>
           <ol className="text-sm text-gray-800 leading-relaxed space-y-2 list-decimal pl-5">
@@ -144,7 +168,7 @@ export default function RankingPage() {
               で許可の業種を確認できます。500万円未満の工事は許可がなくても請け負えるため、許可の有無だけで良し悪しは判断できません。
             </li>
             <li>
-              <strong>保証の書面</strong>：保証の期間と対象となる範囲（防水層・トップコート・雨漏り）が、契約前に書面で示されるかを確認します。
+              <strong>保証の書面</strong>：保証の期間と対象となる範囲（防水層・トップコート・雨漏り）が、契約前に書面で示されるかを確認します。あわせて、その工事に「リフォーム瑕疵保険」を付けられるかも契約前に確認できます。リフォーム瑕疵保険は、リフォーム工事の請負契約を対象に、工事をした部分の不具合の補修費用などが支払われる保険で、保険期間は商品により1〜10年です（国土交通省）。
             </li>
             <li>
               <strong>見積もりの内訳</strong>：現地調査で実測した面積、工法と材料、既存防水層の撤去と下地補修の範囲、施工を自社で行うかが記載されているかを確認します。住まいるダイヤル（国土交通大臣指定の住まいの相談窓口）では、契約前のリフォーム見積書を無料で確認するサービスを行っています。
@@ -155,7 +179,8 @@ export default function RankingPage() {
             <a href="https://www.mlit.go.jp/totikensangyo/const/1_6_bt_000080.html" target="_blank" rel="nofollow noopener" className="underline">国土交通省「建設業の許可とは」</a>・
             <a href="https://www.chord.or.jp/reform/index.html" target="_blank" rel="nofollow noopener" className="underline">住まいるダイヤル「リフォームの見積書に関する相談」</a>・<a href="https://www.chord.or.jp/" target="_blank" rel="nofollow noopener" className="underline">住まいるダイヤル</a>・
             <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/ability_skill/ginoukentei/index.html" target="_blank" rel="nofollow noopener" className="underline">厚生労働省「技能検定制度について」</a>・
-            <a href="https://www.mhlw.go.jp/content/001294212.pdf" target="_blank" rel="nofollow noopener" className="underline">厚生労働省「技能検定職種一覧表」</a>（2026年11月20日確認）
+            <a href="https://www.mhlw.go.jp/content/001294212.pdf" target="_blank" rel="nofollow noopener" className="underline">厚生労働省「技能検定職種一覧表」</a>（2026年11月20日確認）・
+            <a href="https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/jigyousya/about_reform.html" target="_blank" rel="nofollow noopener" className="underline">国土交通省「リフォーム瑕疵保険」</a>（2026年12月1日確認）
           </p>
         </div>
         <div className="flex justify-center gap-3 mt-4 flex-wrap">

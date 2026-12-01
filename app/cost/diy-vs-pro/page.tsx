@@ -97,6 +97,13 @@ export default function DiyVsProPage() {
         <p className="text-gray-600 max-w-2xl mx-auto">
           費用だけで判断せず、品質・保証・リスクを総合的に比較したうえで判断することをおすすめします。
         </p>
+        <p className="text-sm text-gray-600 max-w-2xl mx-auto mt-3">
+          このページは、防水工事をDIYで行うか専門業者に頼むかを決めるための比較です。安さを重視して格安・激安の防水工事業者を探す場合は
+          <Link href="/ranking/cheap/" className="text-[#2563EB] underline">格安・激安の防水工事を選ぶ前に見積もりで確認する項目</Link>
+          を、業者・会社の総合ランキングは
+          <Link href="/ranking/" className="text-[#2563EB] underline">防水工事の業者・会社ランキング</Link>
+          をご覧ください。
+        </p>
       </div>
 
       {/* Comparison Table */}
