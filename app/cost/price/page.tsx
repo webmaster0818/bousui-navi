@@ -16,7 +16,7 @@ const methodCosts = [
     tenSqm: "40,000〜97,000円程度",
     life: "10〜12年（通気緩衝工法は13〜15年ほど）",
     topcoat: "5年に1度程度のトップコート塗り替え",
-    best: "小〜中ベランダ、新築・リフォーム",
+    best: "ベランダの防水方法の主流。1〜2日で工事が完了（広さによる）",
     color: "bg-blue-50 border-blue-200",
     headerColor: "bg-[#2563EB] text-white",
   },
@@ -25,7 +25,7 @@ const methodCosts = [
     tenSqm: "45,000〜88,000円程度",
     life: "10〜15年（密着工法は5年ほど、通気緩衝工法は15年ほど）",
     topcoat: "トップコートの寿命は5年程度",
-    best: "大ベランダ・屋上・改修工事",
+    best: "素材・形状・面積を問わず施工できる。家庭用ベランダで1週間程度",
     color: "bg-green-50 border-green-200",
     headerColor: "bg-[#059669] text-white",
   },
@@ -34,7 +34,7 @@ const methodCosts = [
     tenSqm: "35,000〜93,000円程度",
     life: "12〜18年（加硫ゴムシートは10年ほど、塩ビシートは15年ほど）",
     topcoat: "トップコートの塗り替えは不要",
-    best: "屋上・大面積・商業施設",
+    best: "平坦な広い場所向き。凸凹の多い場所や複雑な形状には向かない",
     color: "bg-orange-50 border-orange-200",
     headerColor: "bg-[#F97316] text-white",
   },
@@ -54,13 +54,13 @@ const priceFactors = [
   { factor: "工法の種類", impact: "high", description: "工法によって材料と工程が異なるため、費用が変わります。下地の状態によっても異なります。" },
   { factor: "下地の状態", impact: "medium", description: "既存防水の劣化が激しいと撤去・補修費用が増加します。" },
   { factor: "足場の要否", impact: "high", description: "2階以上のベランダは足場が必要になり、工事本体とは別に足場の費用がかかります。" },
-  { factor: "業者の種類", impact: "medium", description: "直接施工の専門業者か仲介かによって、見積もりの内訳が変わります。一括見積もりで比較することをおすすめします。" },
+  { factor: "業者の種類", impact: "medium", description: "直接施工の専門業者か仲介かによって、見積もりの内訳が変わります。くらしのマーケットの記事は、外壁塗装会社や防水専門会社は中間マージンが発生しないため費用が安くすむ傾向があるとしています（2026年12月3日確認）。" },
 ];
 
 const faqs = [
   {
     q: "ベランダ防水工事の費用相場はいくらですか？",
-    a: "くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を10平米あたり3.5万〜10万円程度とし、工法別にウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度としています（10平米あたり。税込・税別の記載なし。2026年10月27日確認）。面積・下地の状態・足場の要否で変わるため、金額は業者の見積もりで確認してください。",
+    a: "くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を10平米あたり3.5万〜10万円程度とし、工法別にウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度としています（10平米あたり。税込・税別の記載なし。2026年12月3日確認）。面積・下地の状態・足場の要否で変わるため、金額は業者の見積もりで確認してください。",
   },
   {
     q: "防水工事の費用以外に追加でかかる費用はありますか？",
@@ -68,7 +68,7 @@ const faqs = [
   },
   {
     q: "FRP・ウレタン・シート防水はどれが安いですか？",
-    a: "くらしのマーケットの10平米あたりの費用相場は、ウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度で（2026年10月28日確認）、幅が重なっています。耐用年数やメンテナンス周期、ベランダの形状・面積によって総額は変わります。同記事は、FRP防水をベランダの防水方法の主流とし、シート防水は平坦な広い場所に向き、凸凹の多い場所や形状が複雑なベランダには向かないとしています。",
+    a: "くらしのマーケットの10平米あたりの費用相場は、ウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度で（2026年12月3日確認）、幅が重なっています。耐用年数やメンテナンス周期、ベランダの形状・面積によって総額は変わります。同記事は、FRP防水をベランダの防水方法の主流とし、シート防水は平坦な広い場所に向き、凸凹の多い場所や形状が複雑なベランダには向かないとしています。",
   },
   {
     q: "防水工事の見積書が相場どおりか確認する方法はありますか？",
@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: "防水工事の費用を抑えるにはどうすればよいですか？",
-    a: "まず劣化状態を把握し、3社以上から相見積もりを取得することが基本です。一括見積もりサービスを利用すると相場を把握でき、価格交渉もしやすくなります。また、自治体の助成金・補助金を利用できる場合があるため、工事前にご確認ください。",
+    a: "くらしのマーケットの記事は、3社以上のサービス内容・実績・料金・口コミを比べるとおおよその相場がわかるとし、保証の内容と期間、見積もり以外にかかる費用の有無も確認するよう挙げています（2026年12月3日確認）。また、自治体の助成金・補助金を利用できる場合があるため、工事前にご確認ください。",
   },
   {
     q: "防水工事の費用はどんな要因で変わりますか？",
@@ -102,7 +102,7 @@ export default function PricePage() {
           ベランダ防水工事の費用相場
         </h1>
         <p className="text-gray-600 max-w-2xl mx-auto">
-          10平米あたりの工法別の費用相場、追加でかかる費用、見積書の確認先をまとめています（2026年10月27日確認）。
+          10平米あたりの工法別の費用相場、追加でかかる費用、見積書の確認先をまとめています（2026年12月3日更新）。
         </p>
       </div>
 
@@ -110,7 +110,7 @@ export default function PricePage() {
       <div className="bg-[#EFF6FF] border border-[#2563EB]/20 rounded-2xl p-5 md:p-6 mb-10">
         <p className="text-sm font-bold text-[#2563EB] mb-2">ベランダ防水工事の費用相場の目安は、次のとおりです。</p>
         <p className="text-gray-800 leading-relaxed text-sm md:text-base">
-          くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を<strong>10平米あたり3.5万〜10万円程度</strong>としています。工法別では、ウレタン防水が45,000〜88,000円程度、FRP防水が40,000〜97,000円程度、シート防水が35,000〜93,000円程度です（いずれも10平米あたり。税込・税別の記載なし。2026年10月27日確認）。1平米あたりの単価は同記事に記載がないため、自宅の面積での金額は見積書で確認してください。2階以上では足場の費用や下地補修などが状況に応じて加わります。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。
+          くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を<strong>10平米あたり3.5万〜10万円程度</strong>としています。工法別では、ウレタン防水が45,000〜88,000円程度、FRP防水が40,000〜97,000円程度、シート防水が35,000〜93,000円程度です（いずれも10平米あたり。税込・税別の記載なし。2026年12月3日確認）。工期は、FRP防水が1〜2日（広さによる）、ウレタン防水が家庭用ベランダで1週間程度とされています。1平米あたりの単価は同記事に記載がないため、自宅の面積での金額は見積書で確認してください。2階以上では足場の費用や下地補修などが状況に応じて加わります。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。
           <span className="block mt-2 text-xs text-gray-500">出典：くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事）、住まいるダイヤル「<a href="https://www.chord.or.jp/reform/index.html" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">リフォームの見積書に関する相談</a>」（2026年10月27日確認）</span>
         </p>
       </div>
@@ -137,7 +137,7 @@ export default function PricePage() {
                   <span className="text-gray-500">メンテナンス</span>
                   <span className="font-medium text-gray-700 text-right">{mc.topcoat}</span>
                 </div>
-                <div className="text-xs text-gray-500 mt-2">おすすめ用途：{mc.best}</div>
+                <div className="text-xs text-gray-500 mt-2">向いている場所・工期：{mc.best}</div>
               </div>
             </div>
           </div>
@@ -145,7 +145,7 @@ export default function PricePage() {
       </div>
 
       <p className="text-xs text-gray-500 -mt-8 mb-12">
-        出典：工法別の費用相場は、くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事）によります。トップコートの周期も同記事によります。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">防水工事見積もり.com</a>の工法表（屋上の防水工事）によります（いずれも2026年10月28日確認）。
+        出典：工法別の費用相場は、くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事）によります。トップコートの周期も同記事によります。向いている場所・工期も同記事によります（2026年12月3日確認）。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">防水工事見積もり.com</a>の工法表（屋上の防水工事）によります（いずれも2026年10月28日確認）。
       </p>
 
       {/* Extra Costs */}
@@ -202,7 +202,7 @@ export default function PricePage() {
             <span className="w-8 h-8 bg-[#2563EB] text-white text-sm font-black rounded-full flex items-center justify-center flex-shrink-0">2</span>
             <div>
               <div className="font-bold text-gray-900 text-sm mb-1">3社以上で相見積もりを取る</div>
-              <div className="text-sm text-gray-600">一括見積もりサービスを利用すると、1回の入力で複数社に見積もりを依頼できます。相場を把握でき、価格交渉もしやすくなります。</div>
+              <div className="text-sm text-gray-600">一括見積もりサービスを利用すると、1回の入力で複数社に見積もりを依頼できます。</div>
             </div>
           </li>
           <li className="flex gap-3">
