@@ -22,12 +22,12 @@ const faqs = [
   {
     question: "ベランダ防水工事の費用相場はいくらですか？",
     answer:
-      "くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を10平米あたり3.5万〜10万円程度としています（工法別ではウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度。税込・税別の記載なし。2026年10月30日確認）。面積・下地の状態・足場の要否で変わるため、金額は業者の見積もりで確認してください。",
+      "くらしのマーケットは、ベランダ・屋上の防水工事の費用相場を10平米あたり3.5万〜10万円程度としています（工法別ではウレタン防水45,000〜88,000円程度、FRP防水40,000〜97,000円程度、シート防水35,000〜93,000円程度。税込・税別の記載なし。2026年12月4日確認）。面積・下地の状態・足場の要否で変わるため、金額は業者の見積もりで確認してください。",
   },
   {
     question: "防水工事は何年おきに必要ですか？",
     answer:
-      "防水工事見積もり.comの工法表（屋上の防水工事）は、防水層の耐用年数をFRP防水10〜12年、ウレタン防水10〜15年、シート防水12〜18年としています。トップコートについては、くらしのマーケットが寿命を5年程度としています（いずれも2026年10月30日確認）。紫外線の強さや歩行頻度によって劣化速度は変わります。色あせや細かいひび割れが見られた場合は、早めに専門業者へ相談することをおすすめします。",
+      "防水工事見積もり.comの工法表（屋上の防水工事）は、防水層の耐用年数をFRP防水10〜15年、ウレタン防水10〜15年、シート防水12〜18年としています。トップコートについては、くらしのマーケットが寿命を5年程度としています（いずれも2026年12月4日確認）。紫外線の強さや歩行頻度によって劣化速度は変わります。色あせや細かいひび割れが見られた場合は、早めに専門業者へ相談することをおすすめします。",
   },
   {
     question: "FRP防水とウレタン防水はどちらがおすすめですか？",
@@ -67,7 +67,7 @@ const severityConfig = {
 
 const costRows = [
   { method: "ウレタン防水", cost: "45,000〜88,000円程度", life: "10〜15年" },
-  { method: "FRP防水", cost: "40,000〜97,000円程度", life: "10〜12年" },
+  { method: "FRP防水", cost: "40,000〜97,000円程度", life: "10〜15年" },
   { method: "シート防水", cost: "35,000〜93,000円程度", life: "12〜18年" },
 ];
 
@@ -445,7 +445,7 @@ function CostTable() {
         <h2 className="bw-h2">
           工法別 費用相場（10平米あたり）<small>費用相場</small>
         </h2>
-        <p className="bw-lead">くらしのマーケットが公表している費用相場（2026年10月30日確認）</p>
+        <p className="bw-lead">くらしのマーケットが公表している費用相場（2026年12月4日確認）</p>
         <div className="overflow-x-auto border border-[color:var(--bw-border-strong)]" data-reveal="0">
           <table className="w-full min-w-[480px] text-sm">
             <thead>
@@ -467,7 +467,7 @@ function CostTable() {
           </table>
         </div>
         <p className="mt-3 text-xs leading-relaxed text-[color:var(--bw-muted)]">
-          出典：くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="!text-[color:var(--bw-navy)] !underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事。税込・税別の記載なし。2026年10月30日確認）。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="!text-[color:var(--bw-navy)] !underline">防水工事見積もり.com</a>の工法表（屋上の防水工事・2026年10月30日確認）によります。面積・下地の状態・足場の要否で変わるため、金額は複数社の見積もりで確認してください。トップコートの塗り替えの金額は、公式の情報で確認できないため記載していません。
+          出典：くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="!text-[color:var(--bw-navy)] !underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事。税込・税別の記載なし。2026年12月4日確認）。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="!text-[color:var(--bw-navy)] !underline">防水工事見積もり.com</a>の工法表（屋上の防水工事・2026年12月4日確認）によります。面積・下地の状態・足場の要否で変わるため、金額は複数社の見積もりで確認してください。トップコートの塗り替えの金額は、公式の情報で確認できないため記載していません。
         </p>
         <div className="mt-6">
           <Link href="/cost/price/" className="bw-btn bw-btn--ghost w-full sm:w-auto">

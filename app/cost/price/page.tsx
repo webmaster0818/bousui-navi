@@ -14,7 +14,7 @@ const methodCosts = [
   {
     method: "FRP防水",
     tenSqm: "40,000〜97,000円程度",
-    life: "10〜12年（通気緩衝工法は13〜15年ほど）",
+    life: "10〜15年（通気緩衝工法は13〜15年ほど）",
     topcoat: "5年に1度程度のトップコート塗り替え",
     best: "ベランダの防水方法の主流。1〜2日で工事が完了（広さによる）",
     color: "bg-blue-50 border-blue-200",
@@ -23,7 +23,7 @@ const methodCosts = [
   {
     method: "ウレタン防水",
     tenSqm: "45,000〜88,000円程度",
-    life: "10〜15年（密着工法は5年ほど、通気緩衝工法は15年ほど）",
+    life: "10〜15年（密着工法は10年程度、通気緩衝工法は13〜15年ほど）",
     topcoat: "トップコートの寿命は5年程度",
     best: "素材・形状・面積を問わず施工できる。家庭用ベランダで1週間程度",
     color: "bg-green-50 border-green-200",
@@ -32,7 +32,7 @@ const methodCosts = [
   {
     method: "シート防水",
     tenSqm: "35,000〜93,000円程度",
-    life: "12〜18年（加硫ゴムシートは10年ほど、塩ビシートは15年ほど）",
+    life: "12〜18年（加硫ゴムシートは10年ほど、塩ビシートは12〜18年ほど）",
     topcoat: "トップコートの塗り替えは不要",
     best: "平坦な広い場所向き。凸凹の多い場所や複雑な形状には向かない",
     color: "bg-orange-50 border-orange-200",
@@ -145,7 +145,7 @@ export default function PricePage() {
       </div>
 
       <p className="text-xs text-gray-500 -mt-8 mb-12">
-        出典：工法別の費用相場は、くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事）によります。トップコートの周期も同記事によります。向いている場所・工期も同記事によります（2026年12月3日確認）。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">防水工事見積もり.com</a>の工法表（屋上の防水工事）によります（いずれも2026年10月28日確認）。
+        出典：工法別の費用相場は、くらしのマーケット「<a href="https://curama.jp/rooftop-waterproofing/magazine/2540/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</a>」（2024年9月6日更新の記事）によります。トップコートの周期も同記事によります。向いている場所・工期も同記事によります。耐用年数は<a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">防水工事見積もり.com</a>の工法表（屋上の防水工事）によります（いずれも2026年12月4日確認）。
       </p>
 
       {/* Extra Costs */}
