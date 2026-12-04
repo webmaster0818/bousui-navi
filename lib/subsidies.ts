@@ -163,7 +163,7 @@ export const citySubsidies: CitySubsidy[] = [
       { label: "西宮市「Q&A 対象工事について」（PDF）", href: "https://www.nishi.or.jp/kurashi/sumai/josei/R8-2Reform.files/2026QA3.pdf" },
     ],
     hasPage: true,
-    checked: "2026年11月4日",
+    checked: "2026年12月4日",
   },
   {
     slug: "arida",
