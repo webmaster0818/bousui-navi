@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 
-const CHECKED = "2026年11月1日";
+const CHECKED = "2026年12月5日";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/compare/bousui-pro-vs-bousui-mitsumori/" },
@@ -13,12 +13,12 @@ export const metadata: Metadata = {
 
 const rows: [string, string, string][] = [
   ["サービスの形", "防水工事店（自社で施工）。公式に「完全自社施工」「足場作りから仕上げまで完全自社施工」と記載", "防水工事の専門業者の紹介サービス。優良防水工事業者を最大3社無料で紹介"],
-  ["運営", "株式会社GRACE（神奈川県横浜市中区元町）", "一般社団法人 防水工事推進協会（本社：埼玉県さいたま市大宮区）"],
+  ["運営", "株式会社GRACE（神奈川県横浜市中区元町）", "一般社団法人 防水工事推進協会（本社：埼玉県さいたま市大宮区、東京支社：東京都品川区）。公式の沿革では2011年に運営開始、2014年に協会設立"],
   ["契約の相手", "防水工事屋さんPRO（株式会社GRACE）", "紹介された業者（業者と契約して工事開始）"],
   ["相談・見積もりの費用", "お見積り・点検・相談は無料、キャンセル料なし", "相談から工事後のトラブル相談まで利用者の費用負担なし（加盟する全国約200社の防水工事業者の運営費・加盟金で運営）"],
   ["料金の公開", "料金表あり（税込の参考価格）。ベランダ防水：ウレタン防水59,000円〜・FRP防水79,000円〜・塩ビシート防水119,000円〜・トップコート塗り替え39,000円〜（いずれも1ヶ所）", "工事費は紹介された業者の見積もりによる。手元の見積もりの診断だけの相談も可能"],
   ["連絡の窓口", "電話受付10:00〜19:00（土日定休）", "連絡窓口は代表の福島氏のみで、業者から直接営業連絡はいかないと公式に記載。当日〜1営業日で返信"],
-  ["対応エリア", "公式に記載の29府県（青森県〜和歌山県。北海道・中国・四国・九州・沖縄の記載なし）", "公式の「対応地域」ページで確認（都道府県別ページは一部準備中と記載）"],
+  ["対応エリア", "公式に記載の29都府県（青森県〜和歌山県。北海道・中国・四国・九州・沖縄の記載なし）", "公式トップの対応エリア欄は東京都・神奈川県・埼玉県・千葉県・群馬県・茨城県・大阪府・愛知県・兵庫県・北海道の10都道府県。公式の沿革では2025年に北海道・九州へ拡大"],
   ["保証", "外壁塗装工事には最長10年の保証。施工終了後に保証書・工程写真集を渡すと記載", "施工は紹介された業者が行うため、保証の内容は契約する業者に確認"],
   ["受付の上限", "公式に記載なし", "月の受付人数に上限があると公式に記載"],
 ];
@@ -56,6 +56,16 @@ export default function ComparePage() {
           防水工事屋さんPROと防水工事見積もり.comの違い
         </h1>
       </div>
+
+      <section className="bg-white rounded-2xl border border-gray-200 p-6 mb-8">
+        <h2 className="text-xl font-bold text-gray-900 mb-3">防水工事の見積もりはどこに頼むか</h2>
+        <p className="text-sm text-gray-700 leading-relaxed mb-3">
+          防水工事の見積もりの頼み先は、施工する防水工事店に直接頼む方法と、紹介サービスを通して複数の業者から見積もりを取る方法に分かれます。このページで比べる2つでは、防水工事屋さんPROが前者（自社施工の工事店）、防水工事見積もり.comが後者（防水工事の専門業者を最大3社紹介）にあたります。
+        </p>
+        <p className="text-sm text-gray-700 leading-relaxed">
+          どちらの方法でも、契約前の見積書は、公益財団法人 住宅リフォーム・紛争処理支援センター（住まいるダイヤル）の「リフォーム見積チェックサービス」で無料で相談できます。建築士の相談員が電話で回答し、申し込みはウェブまたは電話（03-3556-5147、10:00〜17:00、土・日・祝休日・年末年始を除く）です（{CHECKED}確認）。頼み先の種類ごとの違いは<Link href="/guide/where-to-ask/" className="text-[#2563EB] underline">ベランダ防水工事はどこに頼む？</Link>で解説しています。
+        </p>
+      </section>
 
       <section className="bg-white rounded-2xl border-2 border-[#059669]/30 p-6 mb-8">
         <h2 className="text-xl font-bold text-gray-900 mb-3">結論</h2>
@@ -95,8 +105,8 @@ export default function ComparePage() {
       <section className="bg-white rounded-2xl border border-gray-200 p-6 mb-8">
         <h2 className="text-xl font-bold text-gray-900 mb-3">選び方の目安</h2>
         <ul className="list-disc pl-5 text-sm text-gray-700 space-y-2">
-          <li>公開された料金表を見て予算の目安をつけ、1社に相談から施工までを任せたい場合は、防水工事屋さんPROが合います。対応エリアは公式に記載の29府県です。</li>
-          <li>複数の防水専門業者の見積もりを比べたい場合や、業者からの直接の営業連絡を避けたい場合は、防水工事見積もり.comが合います。月の受付人数に上限がある点に注意が必要です。</li>
+          <li>公開された料金表を見て予算の目安をつけ、1社に相談から施工までを任せたい場合は、防水工事屋さんPROが合います。対応エリアは公式に記載の29都府県です。</li>
+          <li>複数の防水専門業者の見積もりを比べたい場合や、業者からの直接の営業連絡を避けたい場合は、防水工事見積もり.comが合います。月の受付人数に上限がある点と、対応エリア（公式トップの対応エリア欄は10都道府県）に注意が必要です。</li>
           <li>どちらを使う場合も、ベランダの面積・防水の種類・下地の補修の有無が見積書に書かれているかを確認すると、比較しやすくなります。工法ごとの費用の目安は<Link href="/cost/price/" className="text-[#2563EB] underline">ベランダ防水工事の費用相場</Link>をご覧ください。</li>
         </ul>
       </section>
@@ -132,7 +142,9 @@ export default function ComparePage() {
         <ul className="list-disc pl-5 space-y-0.5">
           <li><a href="https://bousui-pro.com/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">防水工事屋さんPRO「屋上防水、外壁塗装なら防水工事屋さんPRO」（料金表・対応エリア・保証・よくある質問・運営会社）</a></li>
           <li><a href="https://bousuikouji.info/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">防水工事見積もり.com「防水工事の業者紹介と見積もり比較の防水工事見積もり.com」（紹介の流れ・連絡窓口・受付人数の上限）</a></li>
-          <li><a href="https://bousuikouji.info/company/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">防水工事見積もり.com「運営会社|防水工事の業者紹介と見積もり比較の防水工事見積もり.com」（運営団体・無料の仕組み）</a></li>
+          <li><a href="https://bousuikouji.info/company/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">防水工事見積もり.com「運営会社|防水工事の業者紹介と見積もり比較の防水工事見積もり.com」（運営団体・所在地・沿革）</a></li>
+          <li><a href="https://bousuikouji.info/free-reason/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">防水工事見積もり.com「なぜ無料なの？」（加盟業者数・無料の仕組み）</a></li>
+          <li><a href="https://www.chord.or.jp/reform/index.html" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">住まいるダイヤル「リフォームの見積書に関する相談」（リフォーム見積チェックサービス）</a></li>
         </ul>
       </section>
 

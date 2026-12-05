@@ -210,7 +210,7 @@ export const citySubsidies: CitySubsidy[] = [
       { label: "川口市「住宅リフォーム補助金 パンフレット」（PDF）", href: "https://www.city.kawaguchi.lg.jp/material/files/group/117/R8pannhu-kouki.pdf" },
     ],
     hasPage: true,
-    checked: "2026年11月5日",
+    checked: "2026年12月5日",
   },
   {
     slug: "morioka",
