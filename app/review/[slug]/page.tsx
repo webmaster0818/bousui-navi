@@ -52,7 +52,7 @@ export default async function ReviewPage({ params }: Props) {
         headline: r.title,
         description: r.metaDescription,
         image: `https://balcony-bousui-navi.com${r.heroImage}`,
-        dateModified: "2026-06-16",
+        dateModified: (r as { updatedIso?: string }).updatedIso ?? "2026-06-16",
         author: { "@type": "Organization", name: "ベランダ防水ナビ" },
         publisher: { "@type": "Organization", name: "ベランダ防水ナビ", url: "https://balcony-bousui-navi.com/" },
         mainEntityOfPage: `https://balcony-bousui-navi.com/review/${r.slug}/`,
@@ -78,7 +78,7 @@ export default async function ReviewPage({ params }: Props) {
         <span className="label inline-block mb-3 text-primary">{noReviews ? "業者の基本情報" : "業者の口コミ・評判"}</span>
         <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.title}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
-          <time dateTime="2026-06-16">最終更新：{r.updatedAt}</time>
+          <time dateTime={(r as { updatedIso?: string }).updatedIso ?? "2026-06-16"}>最終更新：{r.updatedAt}</time>
           <span className="w-px h-3 bg-border" />
           <span>ベランダ防水ナビ編集部</span>
         </div>
@@ -134,6 +134,13 @@ export default async function ReviewPage({ params }: Props) {
           </table>
         </div>
         <p className="mt-3 text-xs text-text-muted">{r.infoSource}</p>
+        {(r as { companyLinkText?: string }).companyLinkText && (
+          <p className="mt-4 text-[15px] leading-8 text-text-secondary">
+            {(r as { companyLinkText?: string }).companyLinkText}
+            <Link href={`/company/${r.slug}/`} className="text-[#2563EB] underline">{r.companyName}の会社ページ（サービス内容・利用の流れ）</Link>
+            で公式情報をまとめています。
+          </p>
+        )}
       </section>
 
       {/* Reviews / testimonials */}
