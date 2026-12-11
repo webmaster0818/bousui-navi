@@ -227,13 +227,13 @@ export const citySubsidies: CitySubsidy[] = [
       "対象工事の合計金額が税込み33万円以上",
       "令和8年4月13日以降かつ申請日以降に着工し、11月30日までに完了する工事",
     ],
-    status: "申請受付は終了（受付累計830件）。800名を超えた分は受付日ごとの抽選で繰上者を決定",
+    status: "申請受付は終了（受付累計830件）。800名を超えた分は受付日ごとの抽選で繰上者を決定。工事の完了期限（2026年11月30日）も過ぎています。次回の実施は市のページに記載なし（2026年12月11日確認）",
     sources: [
       { label: "盛岡市「※申請受付終了※【物価高騰対応関連】リフォーム支援事業2026（MORIO Payプレミアム商品券発行事業）について」", href: "https://www.city.morioka.iwate.jp/shigoto/sangyo/shogyo/1057585/1055584.html" },
       { label: "盛岡市「対象工事判定一覧表」（PDF）", href: "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/055/584/r8-02-reform-taishouichiran02.pdf" },
     ],
     hasPage: true,
-    checked: "2026年11月5日",
+    checked: "2026年12月11日",
   },
   {
     slug: "matsuyama",
