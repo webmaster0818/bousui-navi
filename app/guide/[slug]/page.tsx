@@ -61,7 +61,7 @@ function Block({ block }: { block: GuideBlock }) {
             <tr key={i} className="bg-white">
               {row.map((cell, j) => (
                 <td key={j} className={`border border-gray-200 px-3 py-2 text-gray-700 align-top ${j === 0 ? "font-medium" : ""}`}>
-                  {cell}
+                  <RichText text={cell} />
                 </td>
               ))}
             </tr>
