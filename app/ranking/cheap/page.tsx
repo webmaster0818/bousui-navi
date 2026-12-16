@@ -6,9 +6,9 @@ import { RelatedGuides } from "@/lib/guides";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ranking/cheap/" },
-  title: "格安・激安の防水工事を選ぶ前に｜費用を安く抑える見積もりの確認項目",
+  title: "格安・激安の防水工事（屋上・ビル・ベランダ）｜安く抑える見積もり11項目",
   description:
-    "格安・激安をうたう防水工事でも、足場や下地補修が別途なら総額は高くなります。ベランダ・屋上の防水工事を安く抑えるために見積書で確認する11項目、契約前の見積書を無料で確認してもらえる住まいるダイヤル、訪問販売のクーリング・オフ（8日以内）をまとめました。",
+    "格安・激安をうたう防水工事でも、足場や下地補修が別途なら総額は高くなります。屋上・ビル・ベランダの防水工事を安く抑えるために見積書で確認する11項目、契約前の見積書を無料で確認してもらえる住まいるダイヤル、訪問販売のクーリング・オフ（8日以内）をまとめました。",
 };
 
 type CheckItem = {
@@ -204,10 +204,10 @@ export default function QuoteChecklistPage() {
           費用を抑えるための確認項目
         </div>
         <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">
-          格安・激安の防水工事を選ぶ前に見積もりで確認する項目
+          格安・激安の防水工事を屋上・ビル・ベランダで選ぶ前に確認する11項目
         </h1>
         <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          格安・激安の防水工事を選ぶときは、工事本体の金額ではなく、足場・既存防水層の撤去・下地補修を含めた総額で比べます。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。自治体の住宅リフォームの補助・融資は、一般社団法人住宅リフォーム推進協議会の「<a href="https://www.j-reform.com/reform-support/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">地方公共団体における住宅リフォーム支援制度検索サイト</a>」で市区町村ごとに検索できます（2026年11月21日確認）。ベランダ・屋上の防水工事の費用は、施工面積・工法・既存の防水層や下地の状態・足場の要否によって変わります。本ページでは、費用を抑えながら適正な工事を依頼するために、見積書で確認する項目と業者への質問例をご説明します。
+          格安・激安の防水工事を選ぶときは、工事本体の金額ではなく、足場・既存防水層の撤去・下地補修を含めた総額で比べます。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。自治体の住宅リフォームの補助・融資は、一般社団法人住宅リフォーム推進協議会の「<a href="https://www.j-reform.com/reform-support/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">地方公共団体における住宅リフォーム支援制度検索サイト</a>」で市区町村ごとに検索できます（2026年11月21日確認）。ベランダ・屋上の防水工事の費用は、施工面積・工法・既存の防水層や下地の状態・足場の要否によって変わります。本ページでは、費用を抑えながら適正な工事を依頼するために、見積書で確認する項目と業者への質問例をご説明します。ビルや陸屋根の屋上の場合は、先に<a href="#okujo-building" className="text-blue-700 underline">屋上・ビルの防水工事を安く依頼するときに確認すること</a>をご覧ください。
         </p>
       </div>
 
@@ -240,7 +240,7 @@ export default function QuoteChecklistPage() {
 
       {/* 屋上・陸屋根・ビル */}
       <section className="bg-white rounded-2xl border border-gray-200 p-6 md:p-8 mb-10">
-        <h2 className="text-xl font-bold text-gray-900 mb-3">屋上・陸屋根・ビルの防水工事を安く依頼するときに確認すること</h2>
+        <h2 id="okujo-building" className="scroll-mt-20 text-xl font-bold text-gray-900 mb-3">屋上・陸屋根・ビルの防水工事を安く依頼するときに確認すること</h2>
         <ul className="list-disc pl-5 space-y-3 text-sm text-gray-700 leading-relaxed">
           <li>
             <span className="font-bold text-gray-900">保護防水か露出防水か：</span>
