@@ -99,6 +99,10 @@ const goodContractorChecks = [
 
 const rankingFaqs = [
   {
+    q: "防水工事は大手の会社に頼んだほうが安心ですか。",
+    a: "会社の規模だけでは判断できません。国土交通大臣許可か都道府県知事許可かは営業所を置く都道府県の数で決まる区分で、施工できる地域や技術の差を表すものではありません（国土交通省）。大手が窓口になっても、施工するのは下請けの専門業者という場合があります。施工する会社の名前と、防水工事業の許可・保証書の内容を確かめてください。",
+  },
+  {
     q: "このランキングは何を基準に順位を決めていますか。",
     a: "対応エリア・防水工事の取扱い範囲・見積もりの取り方・運営形態の4項目を確認したうえで、編集部が総合的に判断して順位を決定しています。掲載料や広告費で順位は変わりません。金額の安さは順位に含めていません。工事金額は面積・下地の状態・足場の要否で変わるためです。",
   },
@@ -480,6 +484,59 @@ export default function RankingPage() {
           で整理しています。見積書の項目の読み方は
           <Link href="/cost/price/" className="text-[#2563EB] font-medium">費用相場のページ</Link>
           を参照してください。
+        </p>
+      </section>
+
+      {/* 大手と地域の専門業者 */}
+      <section className="mt-12 bg-white rounded-2xl border border-gray-200 p-6 md:p-8">
+        <h2 className="text-xl font-bold text-gray-900 mb-3">防水工事の大手とはどこか｜大手と地域の専門業者の違い</h2>
+        <p className="text-sm text-gray-700 leading-relaxed mb-3">
+          防水工事について、売上高で順位をつけた公的なランキングはありません。会社の規模を比べるときに使える公的な材料は、建設業許可の区分と資本金です。国土交通省の調査では、2026年（令和8年）3月末時点で防水工事業の許可を持つ業者は43,365業者で、2000年（平成12年）3月末の14,977業者のおよそ2.9倍です。このうち、2つ以上の都道府県に営業所を置く「国土交通大臣許可」の業者は2,920業者、残る40,445業者は1つの都道府県だけに営業所を置く「都道府県知事許可」の業者です。資本金3億円以上の法人は537業者で、防水工事の多くは各地域の中小の専門業者が担っています。
+        </p>
+        <p className="text-sm text-gray-700 leading-relaxed mb-3">
+          大臣許可か知事許可かは、営業所をどこに置いているかで決まる区分です。国土交通省は、知事許可の業者でも全国どこでも工事ができると説明しています。大臣許可だからといって、施工の技術や対応できる地域が上だとはいえません。
+        </p>
+        <p className="text-sm text-gray-700 leading-relaxed mb-4">
+          ハウスメーカーや全国規模のリフォーム会社に頼むと、相談・契約の窓口は大手になりますが、防水層をつくる工事は防水の専門業者が下請けとして行う場合もあります。会社の大きさで決めるより、「誰が施工するか」を契約の前に確かめておくほうが確実です。
+        </p>
+        <div className="overflow-x-auto rounded-xl border border-gray-100">
+          <table className="w-full text-sm min-w-[640px]">
+            <thead>
+              <tr className="bg-gray-50 text-left text-gray-600">
+                <th className="px-4 py-3 font-bold">依頼先</th>
+                <th className="px-4 py-3 font-bold">相談・契約の相手</th>
+                <th className="px-4 py-3 font-bold">実際に施工する会社</th>
+                <th className="px-4 py-3 font-bold">契約前に確かめること</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-t border-gray-100 align-top">
+                <td className="px-4 py-3">ハウスメーカー・全国規模のリフォーム会社</td>
+                <td className="px-4 py-3">その大手の会社</td>
+                <td className="px-4 py-3">下請けの防水専門業者の場合がある</td>
+                <td className="px-4 py-3">施工する会社の名前と、その会社が防水工事業の許可を持っているか</td>
+              </tr>
+              <tr className="border-t border-gray-100 align-top">
+                <td className="px-4 py-3">複数の都道府県に営業所がある防水専門会社（大臣許可）</td>
+                <td className="px-4 py-3">その会社</td>
+                <td className="px-4 py-3">自社か協力会社</td>
+                <td className="px-4 py-3">担当する営業所と、施工が自社か協力会社か</td>
+              </tr>
+              <tr className="border-t border-gray-100 align-top">
+                <td className="px-4 py-3">地域の防水専門業者（知事許可、または許可が不要な小規模工事のみの業者）</td>
+                <td className="px-4 py-3">その業者</td>
+                <td className="px-4 py-3">多くはその業者</td>
+                <td className="px-4 py-3">防水工事業の許可・防水施工技能士・保証書</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-gray-500 leading-relaxed mt-3">
+          出典：
+          <a href="https://www.mlit.go.jp/report/press/content/002000769.pdf" target="_blank" rel="noopener noreferrer" className="underline">国土交通省「建設業許可業者数調査の結果について－建設業許可業者の現況（令和8年3月末現在）－」</a>
+          （令和8年5月15日）／
+          <a href="https://www.mlit.go.jp/totikensangyo/const/1_6_bt_000080.html" target="_blank" rel="noopener noreferrer" className="underline">国土交通省「建設業の許可とは」</a>
+          （2026年12月17日確認）
         </p>
       </section>
 
