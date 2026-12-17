@@ -5,6 +5,7 @@ import companiesData from "@/data/companies.json";
 import Breadcrumb from "@/components/Breadcrumb";
 import { getVerifiedRating } from "@/lib/verifiedRating";
 import reviewsData from "@/data/reviews.json";
+import { RelatedGuides } from "@/lib/guides";
 
 // 出典つきの口コミをまとめた評判ページ（/review/[slug]/）がある会社
 const reviewSlugs = new Set(
@@ -268,6 +269,8 @@ export default async function CompanyPage({ params }: Props) {
         </a>
       </div>
       )}
+
+      <RelatedGuides path={`/company/${company.slug}/`} />
 
       {/* Related */}
       <div className="mt-8 text-center">
