@@ -6,6 +6,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { getVerifiedRating } from "@/lib/verifiedRating";
 import reviewsData from "@/data/reviews.json";
 import { RelatedGuides } from "@/lib/guides";
+import { affiliateLinks, affiliateNotes } from "@/lib/affiliate";
 
 // 出典つきの口コミをまとめた評判ページ（/review/[slug]/）がある会社
 const reviewSlugs = new Set(
@@ -135,7 +136,15 @@ export default async function CompanyPage({ params }: Props) {
           </div>
         </div>
 
-        {company.officialUrl && (
+        {affiliateLinks[company.slug] ? (
+        <div>
+          <div
+            className="[&_a]:block [&_a]:w-full [&_a]:text-center [&_a]:bg-[#F97316] hover:[&_a]:bg-orange-600 [&_a]:!text-white [&_a]:font-bold [&_a]:py-4 [&_a]:rounded-xl [&_a]:no-underline [&_a]:text-base"
+            dangerouslySetInnerHTML={{ __html: affiliateLinks[company.slug] }}
+          />
+          <p className="mt-2 text-xs text-gray-500">{affiliateNotes[company.slug]}</p>
+        </div>
+        ) : company.officialUrl && (
         <a
           href={company.officialUrl}
           target="_blank"
@@ -252,7 +261,7 @@ export default async function CompanyPage({ params }: Props) {
       )}
 
       {/* CTA（公式URLが確認できている会社のみ） */}
-      {company.officialUrl && (
+      {company.officialUrl && !affiliateLinks[company.slug] && (
       <div className="bg-gradient-to-r from-[#2563EB] to-[#1e40af] rounded-2xl p-8 text-white text-center">
         <h2 className="text-xl font-bold mb-3">{company.name}で無料見積もりを依頼する</h2>
         <p className="text-blue-100 text-sm mb-6">

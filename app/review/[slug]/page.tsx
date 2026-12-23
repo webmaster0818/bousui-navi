@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import reviewsData from "@/data/reviews.json";
 import Breadcrumb from "@/components/Breadcrumb";
+import { affiliateLinks, affiliateNotes } from "@/lib/affiliate";
 
 const OG_IMAGE = { url: "/opengraph-image?v=20261014", width: 1200, height: 630, alt: "ベランダ防水ナビ" };
 
@@ -242,10 +243,20 @@ export default async function ReviewPage({ params }: Props) {
       {/* CTA */}
       <div className="rounded-2xl border border-border bg-surface-alt p-6 text-center">
         <p className="text-sm text-text-secondary mb-4">対応エリアや見積もりの流れは、公式サイトにて最新情報をご確認ください。</p>
+        {affiliateLinks[r.slug] ? (
+          <>
+            <div
+              className="[&_a]:inline-flex [&_a]:items-center [&_a]:justify-center [&_a]:px-6 [&_a]:py-3 [&_a]:rounded-xl [&_a]:bg-primary [&_a]:!text-white [&_a]:font-bold hover:[&_a]:opacity-90"
+              dangerouslySetInnerHTML={{ __html: affiliateLinks[r.slug] }}
+            />
+            <p className="mt-2 text-xs text-text-muted">{affiliateNotes[r.slug]}</p>
+          </>
+        ) : (
         <a href={r.officialUrl} target="_blank" rel="noopener noreferrer"
           className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-primary text-white font-bold hover:opacity-90 transition-opacity">
           {r.companyName} 公式サイト
         </a>
+        )}
         <p className="mt-3 text-xs text-text-muted">本ページにはPR（広告）を含む場合があります。掲載情報は{r.updatedAt}時点のものです。</p>
       </div>
 

@@ -4,6 +4,7 @@ import companiesData from "@/data/companies.json";
 import reviewsData from "@/data/reviews.json";
 import Breadcrumb from "@/components/Breadcrumb";
 import { RelatedGuides } from "@/lib/guides";
+import { affiliateLinks } from "@/lib/affiliate";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ranking/" },
@@ -382,7 +383,15 @@ export default function RankingPage() {
                   >
                     口コミ検証を読む
                   </Link>
-                  {company.officialUrl && (
+                  {affiliateLinks[company.slug] ? (
+                  <div>
+                    <div
+                      className="[&_a]:block [&_a]:text-center [&_a]:bg-[#F97316] hover:[&_a]:bg-orange-600 [&_a]:!text-white [&_a]:font-bold [&_a]:py-2 [&_a]:px-2 [&_a]:rounded-xl [&_a]:no-underline [&_a]:text-xs"
+                      dangerouslySetInnerHTML={{ __html: affiliateLinks[company.slug] }}
+                    />
+                    <p className="mt-1 text-[11px] leading-snug text-gray-500">PR：外壁塗装・屋根塗装の紹介サービスの広告リンク</p>
+                  </div>
+                  ) : company.officialUrl && (
                   <a
                     href={company.officialUrl}
                     target="_blank"
