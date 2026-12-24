@@ -209,7 +209,7 @@ export default function PricePage() {
             <span className="w-8 h-8 bg-[#2563EB] text-white text-sm font-black rounded-full flex items-center justify-center flex-shrink-0">2</span>
             <div>
               <div className="font-bold text-gray-900 text-sm mb-1">3社以上で相見積もりを取る</div>
-              <div className="text-sm text-gray-600">一括見積もりサービスを利用すると、1回の入力で複数社に見積もりを依頼できます。</div>
+              <div className="text-sm text-gray-600">一括見積もりサービスを利用すると、1回の入力で複数社に見積もりを依頼できます。外壁・屋根塗装の紹介サービスについては、<Link href="/review/nurikae/" className="text-[#2563EB] underline">ヌリカエの口コミ・評判</Link>で解説しています。</div>
             </div>
           </li>
           <li className="flex gap-3">

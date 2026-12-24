@@ -77,7 +77,7 @@ export default async function ReviewPage({ params }: Props) {
 
       <header className="mt-2">
         <span className="label inline-block mb-3 text-primary">{noReviews ? "業者の基本情報" : "業者の口コミ・評判"}</span>
-        <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.title}</h1>
+        <h1 className="text-2xl sm:text-3xl font-bold leading-snug text-text-primary mb-4">{r.h1 ?? r.title}</h1>
         <div className="flex items-center gap-3 text-sm text-text-muted mb-6">
           <time dateTime={(r as { updatedIso?: string }).updatedIso ?? "2026-06-16"}>最終更新：{r.updatedAt}</time>
           <span className="w-px h-3 bg-border" />
@@ -239,6 +239,19 @@ export default async function ReviewPage({ params }: Props) {
         <h2 className="text-xl font-bold text-text-primary border-l-4 border-primary pl-3 mb-5">まとめ</h2>
         <p className="text-[15px] leading-8 text-text-secondary">{r.summary}</p>
       </section>
+
+      {r.relatedLinks?.length > 0 && (
+        <section className="mb-10 rounded-2xl border border-border bg-surface p-5">
+          <h2 className="font-bold text-text-primary mb-3">防水工事の依頼先を探すときに確認するページ</h2>
+          <ul className="space-y-2 text-sm">
+            {r.relatedLinks.map((l: { href: string; text: string }) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-primary hover:underline">{l.text}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* CTA */}
       <div className="rounded-2xl border border-border bg-surface-alt p-6 text-center">
