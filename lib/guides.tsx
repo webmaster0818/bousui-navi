@@ -55,7 +55,7 @@ export function pageLabel(href: string): string {
   return PAGE_LABELS[href] ?? href;
 }
 
-/** 本文中の [[表示文字|/パス/]] を内部リンクに変換する */
+/** 本文中の [[表示文字|/パス/]] を内部リンクに変換する（http で始まる場合は外部リンク） */
 export function RichText({ text }: { text: string }) {
   const parts = text.split(/(\[\[[^\]]+\]\])/g);
   return (
@@ -63,6 +63,13 @@ export function RichText({ text }: { text: string }) {
       {parts.map((part, i) => {
         const m = part.match(/^\[\[([^|]+)\|([^\]]+)\]\]$/);
         if (!m) return <span key={i}>{part}</span>;
+        if (m[2].startsWith("http")) {
+          return (
+            <a key={i} href={m[2]} target="_blank" rel="nofollow noopener noreferrer" className="text-[#2563EB] underline">
+              {m[1]}
+            </a>
+          );
+        }
         return (
           <Link key={i} href={m[2]} className="text-[#2563EB] underline">
             {m[1]}
