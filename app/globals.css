@@ -42,6 +42,12 @@ a {
   color: var(--color-primary);
 }
 
+/* 上の a { color } は @layer の外にあり、Tailwind の text-white より優先される。
+   青・オレンジのボタンの文字が青になり読めなかったため、text-white を付けたリンクは白にする（2026-12-28）。 */
+a.text-white {
+  color: #fff;
+}
+
 a:hover {
   opacity: 0.8;
 }
