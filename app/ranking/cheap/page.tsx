@@ -162,7 +162,26 @@ const quickAnswers = [
   },
 ];
 
+/** 防水工の労務単価（国土交通省・令和8年3月適用）。地方ごとの主な都道府県のみ。 */
+const waterproofRates: [string, string][] = [
+  ["北海道", "33,300"],
+  ["宮城県", "32,500"],
+  ["埼玉県", "36,900"],
+  ["千葉県", "36,900"],
+  ["東京都", "38,200"],
+  ["神奈川県", "34,800"],
+  ["愛知県", "31,700"],
+  ["大阪府", "28,900"],
+  ["兵庫県", "27,900"],
+  ["広島県", "28,200"],
+  ["福岡県", "29,600"],
+];
+
 const faqs = [
+  {
+    q: "相場より大幅に安い見積もりは違法ですか。",
+    a: "金額だけでは判断できません。建設業法は、許可を受けた業者が、正当な理由なく、工事に通常必要と認められる原価を下回る金額で契約することを禁じています（第19条の3第2項）。自社が持つ安い資材を使えるなどの正当な理由がある場合は除かれます。安くできる理由と材料費・労務費の内訳を、契約の前に業者へ確認してください。",
+  },
   {
     q: "格安・激安をうたう防水工事は避けたほうがよいですか。",
     a: "金額だけで判断せず、見積書の内訳で判断してください。足場・既存防水層の撤去・下地補修・トップコート・保証が含まれていれば、金額が低くても適正な見積もりである場合があります。反対に、これらが別途や「一式」になっている場合は、契約後に追加費用が発生することがあります。",
@@ -207,7 +226,7 @@ export default function QuoteChecklistPage() {
           格安・激安の防水工事を屋上・ビル・ベランダで選ぶ前に確認する11項目
         </h1>
         <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
-          格安・激安の防水工事を選ぶときは、工事本体の金額ではなく、足場・既存防水層の撤去・下地補修を含めた総額で比べます。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。自治体の住宅リフォームの補助・融資は、一般社団法人住宅リフォーム推進協議会の「<a href="https://www.j-reform.com/reform-support/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">地方公共団体における住宅リフォーム支援制度検索サイト</a>」で市区町村ごとに検索できます（2026年11月21日確認）。ベランダ・屋上の防水工事の費用は、施工面積・工法・既存の防水層や下地の状態・足場の要否によって変わります。本ページでは、費用を抑えながら適正な工事を依頼するために、見積書で確認する項目と業者への質問例をご説明します。ビルや陸屋根の屋上の場合は、先に<a href="#okujo-building" className="text-blue-700 underline">屋上・ビルの防水工事を安く依頼するときに確認すること</a>をご覧ください。
+          格安・激安の防水工事を選ぶときは、工事本体の金額ではなく、足場・既存防水層の撤去・下地補修を含めた総額で比べます。契約前の見積書は、住まいるダイヤル（公益財団法人住宅リフォーム・紛争処理支援センター）の「リフォーム見積チェックサービス」で無料で確認を受けられます。自治体の住宅リフォームの補助・融資は、一般社団法人住宅リフォーム推進協議会の「<a href="https://www.j-reform.com/reform-support/" target="_blank" rel="noopener noreferrer" className="text-[#2563EB] underline">地方公共団体における住宅リフォーム支援制度検索サイト</a>」で市区町村ごとに検索できます（2026年11月21日確認）。ベランダ・屋上の防水工事の費用は、施工面積・工法・既存の防水層や下地の状態・足場の要否によって変わります。本ページでは、費用を抑えながら適正な工事を依頼するために、見積書で確認する項目と業者への質問例をご説明します。ビルや陸屋根の屋上の場合は、先に<a href="#okujo-building" className="text-blue-700 underline">屋上・ビルの防水工事を安く依頼するときに確認すること</a>を、大幅に安い見積もりを受け取った場合は<a href="#low-price-rule" className="text-blue-700 underline">国のルールと職人の単価で確かめる方法</a>をご覧ください。
         </p>
       </div>
 
@@ -265,6 +284,51 @@ export default function QuoteChecklistPage() {
           <a href="https://www.mlit.go.jp/jutakukentiku/house/content/001747006.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2563EB]">国土交通省「長期修繕計画作成ガイドライン・同コメント」（令和6年6月改定）</a>
           、
           <a href="https://www.mlit.go.jp/gobuild/content/001888823.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2563EB]">国土交通省「公共建築改修工事標準仕様書（建築工事編）令和7年版」</a>
+        </p>
+      </section>
+
+      {/* 激安の見積もりと国のルール・労務単価（2027-01-01） */}
+      <section className="bg-white rounded-2xl border border-gray-200 p-6 md:p-8 mb-10">
+        <h2 id="low-price-rule" className="scroll-mt-20 text-xl font-bold text-gray-900 mb-3">激安の見積もりが適正かを、国のルールと職人の単価で確かめる</h2>
+        <div className="space-y-3 text-sm text-gray-700 leading-relaxed">
+          <p>
+            建設業の許可を受けた業者は、正当な理由がある場合を除き、工事に通常必要と認められる原価を下回る金額で請負契約を結ぶことを禁じられています（建設業法第19条の3第2項）。法律は正当な理由の例として、自社が持つ安い資材を使えることを挙げています。見積書に書く材料費や労務費などの額も、通常必要な額を著しく下回ってはなりません（同法第20条第2項）。
+          </p>
+          <p>
+            ほかより大幅に安い見積もりを受け取ったときは、安くできる理由と、材料費・労務費の内訳を業者に確認してください。許可を受けた業者には、契約が成立するまでに内訳を記載した見積書の交付を請求できます（同法第20条第4項）。請求のしかたは
+            <Link href="/guide/bousui-mitsumorisho/" className="text-[#2563EB] font-medium">見積もりの取り方と見積書の見方</Link>
+            で解説しています。
+          </p>
+        </div>
+        <h3 className="text-base font-bold text-gray-900 mt-6 mb-2">防水工の労務単価（1人・8時間あたり）</h3>
+        <p className="text-sm text-gray-700 leading-relaxed mb-3">
+          国土交通省が公共工事の積算用に定めた、令和8年（2026年）3月から適用の単価です。見積書の労務費を読むときの参考になります。
+        </p>
+        <table className="w-full text-sm border-collapse">
+          <thead>
+            <tr className="bg-gray-50 text-left">
+              <th className="p-3 font-bold text-gray-700">都道府県</th>
+              <th className="p-3 font-bold text-gray-700 text-right">防水工の単価</th>
+            </tr>
+          </thead>
+          <tbody>
+            {waterproofRates.map(([pref, yen]) => (
+              <tr key={pref} className="border-t border-gray-100">
+                <td className="p-3 text-gray-800">{pref}</td>
+                <td className="p-3 text-gray-700 text-right tabular-nums">{yen}円</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p className="text-sm text-gray-700 leading-relaxed mt-3">
+          たとえば東京都で、防水工2人が3日作業すると仮定した場合、労務単価の合計は38,200円×2人×3日＝229,200円です。単価には、現場管理費や一般管理費などの諸経費は含まれておらず、材料費や足場の費用も別にかかります。公共工事の積算に使う数値のため、実際の請求額を示すものではありません。
+        </p>
+        <p className="text-xs text-gray-500 leading-relaxed mt-3">
+          出典：
+          <a href="https://laws.e-gov.go.jp/law/324AC0000000100" target="_blank" rel="noopener noreferrer" className="text-[#2563EB]">e-Gov法令検索「建設業法」</a>
+          第19条の3・第20条、
+          <a href="https://www.mlit.go.jp/report/press/content/001981942.pdf" target="_blank" rel="noopener noreferrer" className="text-[#2563EB]">国土交通省「令和8年3月から適用する公共工事設計労務単価について」</a>
+          （2027年1月1日確認。計算例は当サイトによる）
         </p>
       </section>
 
