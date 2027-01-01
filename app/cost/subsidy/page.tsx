@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/cost/subsidy/" },
   title: "ベランダ防水工事・修理に補助金は使える？国の制度は対象外、市区町村の補助が中心【2026年】",
   description:
-    "ベランダの防水工事・修理・リフォームに使える補助金は、主に市区町村の住宅リフォーム補助です。国のみらいエコ住宅2026事業と介護保険の住宅改修では、防水工事は対象外です。我孫子市・岡山市などの受付期間（越谷市の第2期は受付終了）、申請の時期、マンションの場合の注意点を公式の資料をもとにご説明します。",
+    "ベランダの防水工事・修理・リフォームに使える補助金は、主に市区町村の住宅リフォーム補助です。国のみらいエコ住宅2026事業（リフォームは2026年12月31日で受付終了）と介護保険の住宅改修では、防水工事は対象外です。我孫子市などの受付期間、申請の時期、マンションの場合の注意点を公式の資料をもとにご説明します。",
 };
 
 const subsidyTypes = [
@@ -32,12 +32,12 @@ const subsidyTypes = [
     icon: "",
   },
   {
-    name: "みらいエコ住宅2026事業（住宅省エネ2026キャンペーン）",
+    name: "みらいエコ住宅2026事業のリフォーム（受付終了）",
     target: "すべての世帯（平成28年以前に新築された住宅）",
     amount: "40万〜100万円/戸",
-    coverage: "断熱改修を含むリフォーム（開口部・躯体の断熱改修、エコ住宅設備の設置など）。防水工事は補助対象工事のメニューに含まれていません",
-    requirement: "外皮に面する開口部を有する居室で、事業が定める組み合わせの断熱改修（要件化工事）を行うこと。補助額は住宅の新築時期と工事内容によって異なります。交付申請の予約の受付期間は2026年11月16日までで、終了しています。交付申請は遅くとも12月31日まで（予算上限に達した時点で受付終了。2026年11月17日に事業の公式サイトで確認）",
-    where: "国土交通省（登録された住宅省エネ支援事業者が申請）",
+    coverage: "断熱改修を含むリフォーム（開口部・躯体の断熱改修、エコ住宅設備の設置など）。防水工事は補助対象工事のメニューに含まれていませんでした",
+    requirement: "外皮に面する開口部を有する居室で、事業が定める組み合わせの断熱改修（要件化工事）を行うこと。補助額は住宅の新築時期と工事内容によって異なりました。交付申請の受付は2026年12月31日で終了し、リフォームの追加受付は行わないとされています（2027年1月1日に事業の公式サイトで確認）",
+    where: "国土交通省（登録された住宅省エネ支援事業者が申請する仕組み。受付は終了）",
     difficulty: "medium",
     icon: "",
   },
@@ -54,7 +54,7 @@ const subsidyTypes = [
 ];
 
 const steps = [
-  { step: "工事前", action: "申請の時期を確認", detail: "市区町村の制度は、交付決定前に着工した工事を対象外とするものがあります。国のみらいエコ住宅2026事業は、登録事業者が工事の完了・引渡し後に交付申請します。" },
+  { step: "工事前", action: "申請の時期を確認", detail: "市区町村の制度は、交付決定前に着工した工事を対象外とするものがあります。契約や着工の前に、お住まいの市区町村の申請の時期を確認します。" },
   { step: "事前確認", action: "対象工事か確認", detail: "防水工事が補助対象かどうか、対象工法・業者の条件を確認します。" },
   { step: "業者選定", action: "登録業者を選ぶ", detail: "補助金制度によっては、指定・登録業者による施工のみが対象となる場合があります。" },
   { step: "申請書作成", action: "必要書類を準備", detail: "工事見積書、住宅図面、本人確認書類等が必要になります。" },
@@ -67,7 +67,7 @@ const steps = [
 const faqs = [
   {
     q: "ベランダの防水工事に国の補助金は使えますか。",
-    a: "2026年10月22日時点で確認した範囲では、国の制度で防水工事を対象とするものはありません。みらいエコ住宅2026事業の補助対象工事（開口部・躯体の断熱改修、エコ住宅設備の設置など）に防水工事は含まれておらず、介護保険の住宅改修も手すりの取付けや段差の解消など6種類に限られています。ベランダの防水工事を対象に含めるのは、主に市区町村の住宅リフォーム補助です。",
+    a: "2026年10月22日時点で確認した範囲では、国の制度で防水工事を対象とするものはありません。みらいエコ住宅2026事業のリフォームは、補助対象工事（開口部・躯体の断熱改修、エコ住宅設備の設置など）に防水工事を含めておらず、2026年12月31日で受付を終了しました。2027年のみらいエコ・ストック2027事業は予算案の段階で、国土交通省の概要資料に防水工事の記載はありません（2027年1月1日確認）。介護保険の住宅改修も手すりの取付けや段差の解消など6種類に限られています。ベランダの防水工事を対象に含めるのは、主に市区町村の住宅リフォーム補助です。",
   },
   {
     q: "マンションのベランダの防水工事に補助金は使えますか。",
@@ -97,21 +97,21 @@ export default function SubsidyPage() {
           ベランダ防水・修理・リフォームに使える補助金・助成金ガイド
         </h1>
         <p className="text-gray-600 max-w-2xl mx-auto">
-          ベランダの防水工事・修理・リフォームに使える補助金は、主に市区町村の住宅リフォーム補助です。国のみらいエコ住宅2026事業と介護保険の住宅改修では、防水工事は対象外です。
+          ベランダの防水工事・修理・リフォームに使える補助金は、主に市区町村の住宅リフォーム補助です。国のみらいエコ住宅2026事業（リフォームは2026年12月31日で受付終了）と介護保険の住宅改修では、防水工事は対象外です。
         </p>
         <p className="text-sm text-gray-600 max-w-2xl mx-auto mt-3 text-left">
           2026年11月13日に各市の公式サイトで確認した令和8年度の受付期間は、
           <Link href="/cost/subsidy/abiko/" className="text-[#2563EB] underline">我孫子市</Link>
-          （ベランダ等の防水が対象）が2027年2月10日まで、
+          （ベランダ等の防水が対象）が2027年2月10日まで（予算に達した場合は終了）です。
           <Link href="/cost/subsidy/okayama/" className="text-[#2563EB] underline">岡山市</Link>
-          （空き家のリフォームで防水が対象）が2026年12月18日まで（昭和56年5月31日以前に建築着工した建物は11月30日まで）です。我孫子市と岡山市は予算に達した時点で受付を終了します。
+          （空き家のリフォームで防水が対象）の申請受付は2026年12月18日までで、期限を過ぎました。
         </p>
       </div>
 
       <section className="bg-white rounded-2xl border-2 border-[#059669]/30 p-6 mb-8">
         <h2 className="text-xl font-bold text-gray-900 mb-3">ベランダ防水工事に使える補助金の有無</h2>
         <p className="text-sm text-gray-700 leading-relaxed mb-4">
-          ベランダの防水工事・修理を対象に含める補助金は、主に市区町村の住宅リフォーム補助です。国の住宅省エネ2026キャンペーン（みらいエコ住宅2026事業）や介護保険の住宅改修では、防水工事は補助の対象に含まれていません。以下は2026年10月22日に各公式サイトで確認した内容です。
+          ベランダの防水工事・修理を対象に含める補助金は、主に市区町村の住宅リフォーム補助です。国の住宅省エネ2026キャンペーン（みらいエコ住宅2026事業）や介護保険の住宅改修では、防水工事は補助の対象に含まれていません。以下は2026年10月22日に各公式サイトで確認した内容です（国の事業の受付状況は2027年1月1日確認）。
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm border-collapse">
@@ -129,9 +129,14 @@ export default function SubsidyPage() {
                 <td className="border border-gray-200 px-3 py-2">お住まいの市区町村の住宅担当課、<a href="https://www.j-reform.com/reform-support/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">住宅リフォーム支援制度検索サイト</a></td>
               </tr>
               <tr>
-                <td className="border border-gray-200 px-3 py-2 font-medium">みらいエコ住宅2026事業（国土交通省）</td>
-                <td className="border border-gray-200 px-3 py-2">補助対象工事のメニュー（開口部・躯体の断熱改修、エコ住宅設備の設置など）に防水工事は含まれていません。断熱改修と同時に行っても、防水工事の費用は補助額に算入されません</td>
-                <td className="border border-gray-200 px-3 py-2">登録された住宅省エネ支援事業者、<a href="https://mirai-eco2026.mlit.go.jp/reform/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">事業の公式サイト</a></td>
+                <td className="border border-gray-200 px-3 py-2 font-medium">みらいエコ住宅2026事業のリフォーム（国土交通省・受付終了）</td>
+                <td className="border border-gray-200 px-3 py-2">補助対象工事のメニュー（開口部・躯体の断熱改修、エコ住宅設備の設置など）に防水工事は含まれていませんでした。2026年12月31日で交付申請の受付を終了し、追加受付は行わないとされています</td>
+                <td className="border border-gray-200 px-3 py-2"><a href="https://mirai-eco2026.mlit.go.jp/reform/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">事業の公式サイト</a></td>
+              </tr>
+              <tr>
+                <td className="border border-gray-200 px-3 py-2 font-medium">みらいエコ・ストック2027事業（国土交通省・環境省・予算案）</td>
+                <td className="border border-gray-200 px-3 py-2">令和9年度当初予算案の事業で、国会で予算が成立することが前提です。国土交通省の概要資料は、工事の例に断熱改修や構造躯体等の劣化対策に係る改修などを挙げていますが、防水工事の記載はありません。詳細資料は準備中です</td>
+                <td className="border border-gray-200 px-3 py-2"><a href="https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_mn4_000041.html" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">国土交通省の事業ページ</a></td>
               </tr>
               <tr>
                 <td className="border border-gray-200 px-3 py-2 font-medium">介護保険の住宅改修</td>
@@ -188,6 +193,10 @@ export default function SubsidyPage() {
           <a href="https://www.city.abiko.chiba.jp/kurashi/sumai/josei/reform/index.files/080327_R8_tebiki.pdf" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">我孫子市「住宅リフォーム補助金 申請の手引き」（令和8年度）</a>
           ／
           <a href="https://mirai-eco2026.mlit.go.jp/reform/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">みらいエコ住宅2026事業「対象要件の詳細【リフォーム】」</a>
+          ／
+          <a href="https://mirai-eco2026.mlit.go.jp/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">みらいエコ住宅2026事業 公式サイト（2027年1月1日確認）</a>
+          ／
+          <a href="https://www.mlit.go.jp/jutakukentiku/house/content/002052604.pdf" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">国土交通省「みらいエコ・ストック2027事業の概要【住みつぐエコリフォーム】」（PDF・2027年1月1日確認）</a>
           ／
           <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">厚生労働省「福祉用具・住宅改修」</a>
           ／
@@ -254,13 +263,15 @@ export default function SubsidyPage() {
           );
         })}
         <p className="text-xs text-gray-500 leading-relaxed">
-          子育てエコホーム支援事業は、2024年12月31日で交付申請（予約を含む）の受付を終了しています。住宅省エネ2026キャンペーンのリフォーム向け事業には、みらいエコ住宅2026事業のほか、窓の断熱改修を対象とする先進的窓リノベ2026事業（環境省）があります。
+          子育てエコホーム支援事業は、2024年12月31日で交付申請（予約を含む）の受付を終了しています。窓の断熱改修を対象とする先進的窓リノベ2026事業（環境省）も、2026年12月31日で交付申請の受付を終了しました（2027年1月1日確認）。
           出典（2026年10月22日に公式サイトで確認）：
           <a href="https://jutaku-shoene2026.mlit.go.jp/about/reform.html" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">住宅省エネ2026キャンペーン「リフォームについて」</a>
           ／
           <a href="https://mirai-eco2026.mlit.go.jp/reform/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">みらいエコ住宅2026事業「リフォーム」</a>
           ／
           <a href="https://kosodate-ecohome.mlit.go.jp/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">子育てエコホーム支援事業</a>
+          ／
+          <a href="https://window-renovation2026.env.go.jp/" target="_blank" rel="noopener noreferrer" className="text-[#059669] underline">先進的窓リノベ2026事業 公式サイト（2027年1月1日確認）</a>
         </p>
       </div>
 
@@ -304,7 +315,7 @@ export default function SubsidyPage() {
             <svg className="w-4 h-4 text-[#2563EB] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
             </svg>
-            <span>国のみらいエコ住宅2026事業では、断熱改修と同時に工事を行う場合でも、防水工事の費用は補助額に算入されません。見積書で補助対象の工事と防水工事を分けて記載してもらうと、自己負担額を確認しやすくなります。</span>
+            <span>補助金を使う工事と防水工事を同時に行う場合は、見積書で補助対象の工事とそれ以外の工事を分けて記載してもらうと、自己負担額を確認しやすくなります。</span>
           </li>
           <li className="flex gap-2 text-sm text-gray-700">
             <svg className="w-4 h-4 text-[#2563EB] mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">

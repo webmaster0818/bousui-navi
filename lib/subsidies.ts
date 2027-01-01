@@ -298,7 +298,7 @@ export const citySubsidies: CitySubsidy[] = [
       "市内の施工業者による居住用部分の工事で、改修後に活用すること（賃貸・売却・自己や親族の居住）",
       "申請前に事前相談が必要",
     ],
-    status: "申請受付は2026年5月1日〜12月18日（昭和56年5月31日以前に建築着工した建物は11月30日まで）。予算に達し次第終了",
+    status: "令和8年度の申請受付期間（2026年5月1日〜12月18日。昭和56年5月31日以前に建築着工した建物は11月30日まで）は過ぎました",
     sources: [
       { label: "岡山市「空家等適正管理支援事業（リフォーム）」", href: "https://www.city.okayama.jp/kurashi/0000006210.html" },
       { label: "岡山市「空家等適正管理支援事業（リフォーム）パンフレット」（PDF）", href: "https://www.city.okayama.jp/kurashi/cmsfiles/contents/0000006/6210/R8.pannfu.pdf" },
