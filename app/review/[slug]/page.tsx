@@ -142,6 +142,13 @@ export default async function ReviewPage({ params }: Props) {
             で公式情報をまとめています。
           </p>
         )}
+        {r.slug === "bousui-mitsumori" && (
+          <p className="mt-4 text-[15px] leading-8 text-text-secondary">
+            特定のサービスに限らず、見積もりを依頼するときに伝えることと、見積書の内訳の読み方は
+            <Link href="/guide/bousui-mitsumorisho/" className="text-[#2563EB] underline">防水工事の見積もりの取り方と見積書の見方</Link>
+            をご覧ください。
+          </p>
+        )}
       </section>
 
       {/* Reviews / testimonials */}

@@ -251,6 +251,17 @@ export default async function CompanyPage({ params }: Props) {
         </div>
       ) : null}
 
+      {company.slug === "bousui-mitsumori" && (
+        <div className="bg-white rounded-2xl border border-gray-200 p-6 mb-8">
+          <h2 className="font-bold text-gray-900 text-base mb-2">防水工事の見積もりを比べる前に確認すること</h2>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            紹介された業者の見積書は、総額だけでなく、材料費・労務費・その他の経費の内訳と、工程ごとの作業日数をそろえて比べます。建設業の許可を受けた業者には、契約の前に内訳を記載した見積書の交付を請求できます（建設業法第20条、2026年12月17日確認）。依頼するときに伝える内容と、見積書の項目の読み方は
+            <Link href="/guide/bousui-mitsumorisho/" className="text-[#2563EB] underline">防水工事の見積もりの取り方と見積書の見方</Link>
+            で説明しています。
+          </p>
+        </div>
+      )}
+
       {(company.slug === "bousui-pro" || company.slug === "bousui-mitsumori") && (
         <div className="bg-white rounded-2xl border border-gray-200 p-6 mb-8">
           <h2 className="font-bold text-gray-900 text-base mb-2">比較ページ</h2>
